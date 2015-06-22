@@ -8,6 +8,7 @@ cd external
 make
 
 3. build meshlab
+
 cd ..
 
 fix meshlab_full.pro as in http://sourceforge.net/p/meshlab/bugs/395/
