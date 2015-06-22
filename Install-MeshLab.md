@@ -14,7 +14,7 @@
 
     modify ./meshlabplugins/io_base/Makefile. Add -lGLU to LIBS    
     
-Now you need to modify common/Makefile to enable c++11:
+Maybe you need to modify Makefile recursively to enable c++11:
 
     sed -i 's/-pipe/-std=gnu++11 -pipe/g' `find ./ -name 'Makefile'`
     make
