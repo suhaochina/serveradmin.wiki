@@ -1,23 +1,20 @@
 * svn checkout svn://svn.code.sf.net/p/vcg/code/trunk/vcglib vcglib
+
 * build external dependencies
+   
+     cd external
 
-cd external
+     /data1/opt/Qt/5.2.1/gcc_64/bin/qmake -recursive external.pro
 
-/data1/opt/Qt/5.2.1/gcc_64/bin/qmake -recursive external.pro
-
-make
+     make
 
 * build meshlab
-
-cd ..
-
-fix meshlab_full.pro as in http://sourceforge.net/p/meshlab/bugs/395/
-
-/data1/opt/Qt/5.2.1/gcc_64/bin/qmake -recursive meshlab_full.pro
-
+    
+    modify ./common/Makefile. Add -lGLU to CXXFLAGS    
+    /data1/opt/Qt/5.2.1/gcc_64/bin/qmake -recursive meshlab_full.pro
+    
 Now you need to modify common/Makefile to enable c++11:
 
-sed -i 's/-pipe/-std=gnu++11 -pipe/g' `find ./ -name 'Makefile'`
-
-make
+    sed -i 's/-pipe/-std=gnu++11 -pipe/g' `find ./ -name 'Makefile'`
+    make
 
