@@ -9,9 +9,10 @@
      make
 
 * build meshlab
-    
-    modify ./common/Makefile. Add -lGLU to CXXFLAGS    
+
     /data1/opt/Qt/5.2.1/gcc_64/bin/qmake -recursive meshlab_full.pro
+
+    modify ./meshlabplugins/io_base/Makefile. Add -lGLU to LIBS    
     
 Now you need to modify common/Makefile to enable c++11:
 
