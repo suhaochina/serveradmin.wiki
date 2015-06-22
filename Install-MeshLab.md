@@ -19,3 +19,5 @@ Maybe you need to modify Makefile recursively to enable c++11:
     sed -i 's/-pipe/-std=gnu++11 -pipe/g' `find ./ -name 'Makefile'`
     make
 
+Maybe you also need to modify vcglib/wrap/io_trimesh/import_obj.h following the suggestions of http://sourceforge.net/p/meshlab/bugs/206/
+    
