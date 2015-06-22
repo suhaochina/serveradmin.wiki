@@ -1,5 +1,5 @@
-1. svn checkout svn://svn.code.sf.net/p/vcg/code/trunk/vcglib vcglib
-2. build external dependencies
+* svn checkout svn://svn.code.sf.net/p/vcg/code/trunk/vcglib vcglib
+* build external dependencies
 
 cd external
 
@@ -7,7 +7,7 @@ cd external
 
 make
 
-3. build meshlab
+* build meshlab
 
 cd ..
 
